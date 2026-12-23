@@ -1,6 +1,6 @@
 # Firefighting Robot Car
 
-A small Arduino car that looks for a flame, drives up to it and sprays water on it.
+A small Arduino car designed to look for a flame, drive up to it and spray water on it.
 
 I built the car on my own as a hardware project in my first semester, in 2025. This repository also holds version 2, a 2026 redesign of its wiring and control program.
 
