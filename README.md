@@ -2,7 +2,7 @@
 
 A small Arduino car that looks for a flame, drives up to it and sprays water on it.
 
-I built the car as a hardware project in my first semester, in 2025. This repository also holds version 2, a 2026 redesign of its wiring and control program.
+I built the car on my own as a hardware project in my first semester, in 2025. This repository also holds version 2, a 2026 redesign of its wiring and control program.
 
 ![Version 1 on a table, with the water bottle and pump at the back and the servo at the front](photos/side.jpg)
 
